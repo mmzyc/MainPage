@@ -16,5 +16,17 @@
     "icon": "/images/icon/afdian.png",
     "tip": "支持一下吧qwq",
     "url": "https://afdian.com/a/mjmm666"
+  },
+  {
+    "name": "Douyin",
+    "icon": "/images/icon/douyin.png",
+    "tip": "我的抖音",
+    "url": "https://www.douyin.com/user/MS4wLjABAAAAN87kJ28lvjbt52T2osDxfUh3_byNgfs-_9YDXkUMhQVzV0a6K_kstr9iCoy8xAYL"
+  },
+  {
+    "name": "Kuaishou",
+    "icon": "/images/icon/kuaishou.png",
+    "tip": "我的快手",
+    "url": "https://www.kuaishou.com/profile/3xv5bxiphq38sgq"
   }
 ]
